@@ -1,0 +1,36 @@
+{
+ "name": "SIMAK — professional uskunalar",
+ "short_name": "SIMAK",
+ "lang": "uz",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#0E0F11",
+ "theme_color": "#111214",
+ "icons": [
+  {
+   "src": "img/belgi-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/belgi-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "img/belgi-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/belgi-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
