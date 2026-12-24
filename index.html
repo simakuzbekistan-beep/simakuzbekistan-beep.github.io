@@ -851,7 +851,7 @@ function Stage(){var r=null;try{r=R()}catch(e){if(window.__d3test)throw e}if(!r)
  function size(){if(!host)return;var q=Math.min(devicePixelRatio||1,2),w=Math.round(Math.min(host.clientWidth*q,1000)*(mv||drag||th?lo:1));if(w)r.size(w)} /* kuchsiz telefonda faqat harakat paytida o'lcham kamayadi, tinch holatda to'liq tiniqlik */
  function frame(t){raf=0;if(!host||!cur||self.dead)return;var g=t-(last||t-16);
   var rest=!mv&&!drag&&Math.abs(th)<.0008;if(rest&&g<eco&&last){kick();return} /* tinch jarayon ~30 kadr, kuchsiz telefonda kamroq */
-  last=t;var dt=Math.min(.05,g/1000);slow=g>(rest?eco+34:46)&&g<900?slow+1:Math.max(0,slow-1);if(slow>9){slow=0;if(rest)eco=Math.min(150,eco+40);else if(lo>.6)lo=Math.max(.6,lo*.8)}
+  last=t;var dt=Math.min(.09,g/1000);slow=g>(rest?eco+34:46)&&g<900?slow+1:Math.max(0,slow-1);if(slow>9){slow=0;if(rest)eco=Math.min(150,eco+40);else if(lo>.6)lo=Math.max(.6,lo*.8)}
   var n=null,op=0;
   if(mv){mv.t+=dt/mv.d;var e=Math.min(1,mv.t);
    if(mv.k==='rev'){var up=mv.to>mv.fr;rev=mv.fr+(mv.to-mv.fr)*(up?e:ez(e));th=mv.a0*(1-ez(Math.min(1,e*3)))+mv.dir*mv.A*.5*(1-Math.cos(2*Math.PI*ez(e)*.5+Math.PI*e));}
