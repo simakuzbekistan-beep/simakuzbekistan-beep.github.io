@@ -697,7 +697,7 @@ function showV(c){V.poster=c.poster;V.src=c.src;vl.querySelector('.vcap b').text
 vl.addEventListener('click',function(e){if(e.target===vl||e.target.closest('.vl-x'))hideV()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vl.classList.contains('on')){e.stopPropagation();hideV()}},true);
 new MutationObserver(function(){if(ms.dataset.v!=='m')return;var cs=BY[(location.hash||'').replace('#m-','')]||[],mi=L.querySelector('.mi');if(!mi||!cs.length||L.querySelector('.ms-vid'))return;var bn=el('div','ms-vid');
- cs.forEach(function(c){var p=el('button','mi-play');p.type='button';p.innerHTML='<img src="'+c.poster+'" alt=""><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span><b>Ishlashini ko\'rish</b><small>Video · '+(c.izoh||'')+'</small></span>';p.addEventListener('click',function(){showV(c)});bn.appendChild(p)});L.insertBefore(bn,mi)}).observe(L,{childList:true});
+ cs.forEach(function(c){var p=el('button','mi-play');p.type='button';p.innerHTML='<img src="'+c.poster+'" alt=""><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span><b>Ishlashini ko\'rish</b><small>Video · '+(c.izoh||'')+'</small></span>';p.addEventListener('click',function(){showV(c)});bn.appendChild(p)});L.insertBefore(bn,mi.nextSibling)}).observe(L,{childList:true});
 })();
 /* SIMAK jonli uskuna: uskuna pikseli doim asl rasmdan olinadi, faqat mahsulot jonlanadi.
    Tinch holatda ekranda asl rasmning o'zi turadi. Kutubxonasiz WebGL2. */
