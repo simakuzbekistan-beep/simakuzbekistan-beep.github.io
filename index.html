@@ -285,7 +285,106 @@ section.dark .lead{color:#A3A7AE}
 .mi-t em{font-style:normal;color:#9EA2AA;font-size:14px;line-height:1.45}
 .mi-t .btn{align-self:flex-start;margin-top:6px}
 @media (max-width:700px){.mi{grid-template-columns:1fr}.mi-t{padding:16px 16px 18px}.mi-t b{font-size:18px}.ms-l{padding:12px 12px 90px;gap:12px}.ms-h{padding:12px 14px}.ms-h b{font-size:17px}.mi-t .btn{align-self:stretch;justify-content:center}}
+
+/* anim: umumiy */
+.vx{position:relative;overflow:hidden;background:#0b0c0d}
+.vx video,.vx img.vp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vx video{opacity:0;transition:opacity .6s}
+.vx.pl video{opacity:1}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.02em;color:#fff;background:rgba(14,15,17,.62);border:1px solid rgba(255,255,255,.14);padding:5px 10px 5px 8px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff2b33;box-shadow:0 0 0 0 rgba(255,43,51,.7);animation:lv 1.6s infinite}
+@keyframes lv{70%{box-shadow:0 0 0 9px rgba(255,43,51,0)}100%{box-shadow:0 0 0 0 rgba(255,43,51,0)}}
+.vbadge{position:absolute;z-index:4;left:10px;top:10px}
+.vcap{position:absolute;z-index:4;left:0;right:0;bottom:0;padding:44px 14px 13px;background:linear-gradient(180deg,transparent,rgba(8,9,10,.86));color:#fff}
+.vcap b{display:block;font-size:16px;line-height:1.2}
+.vcap span{display:block;font-size:13px;color:#cfd1d6;margin-top:2px}
+.vprog{position:absolute;z-index:5;left:10px;right:10px;top:8px;display:flex;gap:4px}
+.vprog i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.vprog i b{display:block;height:100%;width:0;background:#fff}
+@media (prefers-reduced-motion:reduce){.vx video{display:none}}
+
+.bz{padding-top:22px}
+.bz-st{position:relative;border-radius:22px;overflow:hidden;min-height:560px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);display:flex;align-items:flex-end}
+.bz-bg{position:absolute;inset:0;opacity:0;transition:opacity .8s ease}
+.bz-bg.on{opacity:1}
+.bz-bg video{object-position:center 40%}
+.bz-bg .kb{animation:kb 10s ease-in-out infinite alternate}
+.bz-sh{position:absolute;inset:0;pointer-events:none}
+.bz-h1{font-size:clamp(30px,4vw,48px)!important;margin:0!important;line-height:1.05}
+.bz-h1::after{display:none!important}
+.bz-in .live{align-self:flex-start}
+@media (min-width:921px){
+ .bz-st{background:radial-gradient(70% 90% at 80% 50%,rgba(224,30,38,.28),transparent 70%),#111214}
+ .bz-bg{left:auto;right:28px;top:28px;bottom:28px;width:min(36%,380px);border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:translateX(30px) scale(.96);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1)}
+ .bz-bg.on{transform:none}
+ .bz-st .bz-lv{position:absolute;z-index:4;right:42px;top:42px}
+}
+.bz-in{position:relative;z-index:3;padding:40px;max-width:640px;width:100%;min-width:0;display:flex;flex-direction:column;gap:14px;align-self:center}
+.bz-q{margin:0;font-size:15px;color:#cfd1d6;font-weight:600}
+.bz-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.bz-t{font:inherit;font-weight:700;font-size:15px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:10px 16px;cursor:pointer;transition:.2s;min-height:44px}
+.bz-t:hover{border-color:#fff}
+.bz-t.on{background:var(--red);border-color:var(--red);box-shadow:0 8px 22px rgba(224,30,38,.4)}
+.bz-o{display:flex;flex-direction:column;gap:10px;animation:rise .55s both}
+.bz-h{font-size:clamp(24px,3vw,34px);line-height:1.1}
+.bz-p{margin:0;color:#d5d7db;font-size:16px}
+.bz-c{display:flex;flex-wrap:wrap;gap:8px}
+.bz-c button{font:inherit;font-size:14px;font-weight:600;color:#0E0F11;background:#fff;border:0;border-radius:10px;padding:10px 13px;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:44px;transition:transform .15s}
+.bz-c button:hover{transform:translateY(-2px)}
+.bz-c button::after{content:"\203A";color:var(--red);font-size:20px;line-height:0}
+.bz-tg{align-self:flex-start}
+@media (max-width:920px){.bz-st{background:#0c0d0e}.bz-bg{bottom:auto;height:104vw}.bz-bg::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:45%;background:linear-gradient(0deg,#0c0d0e,rgba(12,13,14,0));z-index:3}.bz-bg[data-k=osh] video,.bz-bg[data-k=osh] img{object-position:center 74%}.bz-lv{position:absolute;z-index:4;left:14px;top:14px}.bz{padding:12px 12px 0}.bz-st{min-height:auto;padding-top:62vw;border-radius:16px;margin-bottom:70px}.bz-in{padding:20px 16px}.bz-sh{background:linear-gradient(0deg,rgba(10,11,12,.95) 0%,rgba(10,11,12,.7) 48%,rgba(10,11,12,0) 74%)}.bz-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.bz-t{flex:none}.bz-tg{align-self:stretch}}
+.ishda{padding-top:64px}
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin}
+.reel{all:unset;cursor:pointer;scroll-snap-align:start;display:block;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(14,15,17,.18);transition:transform .25s}
+.reel .vx{aspect-ratio:9/16}
+.reel em{display:inline-block;margin-top:8px;font-style:normal;font-weight:700;font-size:13px;color:#fff;background:var(--red);padding:6px 10px;border-radius:999px}
+.reel:hover{transform:translateY(-4px)}
+.reel:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (max-width:920px){.reels{grid-auto-columns:62%}}
+.fc-img img{animation:none!important}
+.fc-img{transform-style:preserve-3d}
+.fc-f{position:relative}
+.tilt{transition:transform .35s cubic-bezier(.2,.7,.2,1);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.tilt::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.22),transparent 45%);opacity:var(--go,0);transition:opacity .3s}
+.ms-vid{flex:none;display:flex;gap:10px;flex-wrap:wrap}
+.mi-play{display:flex;align-items:center;gap:12px;background:#16181B;color:#fff;border:1px solid #2C2F35;border-radius:14px;padding:8px 16px 8px 8px;font-family:inherit;cursor:pointer;text-align:left;transition:border-color .2s}
+.mi-play img{width:46px;height:62px;object-fit:cover;border-radius:8px}
+.mi-play svg{width:26px;height:26px;color:#fff;background:var(--red);border-radius:50%;padding:6px;flex:none}
+.mi-play b{display:block;font-size:15px}.mi-play small{display:block;color:#9EA2AA;font-size:12.5px;margin-top:2px}
+.mi-play:hover{border-color:var(--red)}
+.mi-play:hover{filter:brightness(.92)}
+.mi-tag{position:absolute;z-index:4;left:12px;top:12px;pointer-events:none}
+.loupe{position:absolute;z-index:6;width:170px;height:170px;border-radius:50%;pointer-events:none;border:3px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.5);background-repeat:no-repeat;display:none;transform:translate(-50%,-50%)}
+.mi-img.lz .loupe{display:block}
+.mi-hint{position:absolute;z-index:4;right:12px;bottom:30px;font-size:11.5px;white-space:nowrap;color:#fff;background:rgba(14,15,17,.7);padding:5px 9px;border-radius:999px;pointer-events:none;opacity:.9}
+@media (hover:none){.mi-hint{display:none}}
+.vl{position:fixed;inset:0;z-index:300;background:rgba(5,6,7,.9);display:none;place-items:center;padding:20px}
+.vl.on{display:grid;animation:msF .25s both}
+.vl-b{position:relative;width:min(420px,92vw);aspect-ratio:9/16;max-height:86vh;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vl-b video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vl-x{position:absolute;z-index:6;right:12px;top:22px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(14,15,17,.7);color:#fff;font-size:24px;cursor:pointer}
+.vl .vcap a{display:inline-block;margin-top:10px}
+/* aylantirganda paydo bo'lish (zamonaviy brauzerlarda CSS bilan) */
+@supports (animation-timeline: view()){
+ .cat,.fc,.steps li,.cbox{animation:vin linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+ @keyframes vin{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+ .cat-top img:not(.cat-usk){animation:par linear both!important;animation-timeline:view()!important}
+ @keyframes par{from{transform:scale(1.18) translateY(-6%)}to{transform:scale(1.18) translateY(6%)}}
+ h2::after{animation:ln linear both;animation-timeline:view();animation-range:entry 20% cover 40%}
+ @keyframes ln{from{width:0}to{width:58px}}
+}
+/* "Uskunalarimiz": tebranish o'rniga sekin aylanuvchi yorug'lik */
+.fc-img img{animation:none!important}
+.fc-img{position:relative}
+.fc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);background-size:300% 100%;animation:gl2 5s ease-in-out infinite;pointer-events:none}
+.fc:nth-child(2n) .fc-img::after{animation-delay:-2.5s}
+/* magnit tugma (kompyuter) */
+.btn-red{transition:transform .2s,filter .15s}
+@media (prefers-reduced-motion:reduce){.bug,.hero-banner::after,.fc-img::after{display:none}}
+
 </style>
+<!-- Meta Pixel: namunada o'chirilgan, jonli saytda qoladi -->
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -330,18 +429,7 @@ src="https://www.facebook.com/tr?id=3315628741961470&ev=PageView&noscript=1"
 <main>
 <div class="hero">
   <div class="streaks"></div>
-  <div class="hero-banner"><img src="img/hero.jpg" alt="SIMAK professional uskunalari: pech, mikser, go'sht qiymalagich, suyak arra, lavash apparati" width="1920" height="1072" fetchpriority="high"></div>
-  <div class="wrap">
-    <div>
-      <h1>Biznesingiz uchun professional <span>uskunalar</span></h1>
-      <p>Qassobxona, nonvoyxona, qandolat, fast-food va oshxona uchun professional uskunalar. Ish hajmingizga mos modelni tanlashga yordam beramiz va O'zbekiston bo'ylab yetkazib beramiz.</p>
-      <div class="cta">
-        <a class="btn btn-red" href="https://t.me/simak_admin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.300-1.800.8l-4.800-3.600-2.300 2.300c-.3.300-.5.500-1 .5l.3-4.900 9-8.100c.4-.3-.1-.5-.6-.2L6.400 12.800l-4.800-1.500c-1-.3-1-1 .2-1.500L20.500 2.600c.9-.3 1.600.2 1.400 1.700z"/></svg>Telegramdan yozish</a>
-        <a class="btn btn-ghost" href="tel:+998948994499"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.700-.4 1-.2 1.100.4 2.300.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .7-.2 1z"/></svg>Qo'ng'iroq qilish</a>
-      </div>
-    </div>
-    
-  </div>
+  <div class="hero-banner bz"><div class="bz-st"><div data-k="qassob" class="vx bz-bg on" data-c="qiyma"><img class="vp" src="m/qiyma.jpg" alt="Go'sht qiymalagich: Qiyma ip-ip, bir tekis chiqadi" loading="lazy"><video  loop muted playsinline preload="metadata" poster="m/qiyma.jpg"><source src="m/qiyma.mp4" type="video/mp4"></video></div><div data-k="lagmon" class="vx bz-bg" data-c="lagmon"><img class="vp" src="m/lagmon.jpg" alt="Lag'mon apparati: Xamirni bir xil ingichka kesadi" loading="lazy"><video  loop muted playsinline preload="none" poster="m/lagmon.jpg"><source src="m/lagmon.mp4" type="video/mp4"></video></div><div data-k="non" class="vx bz-bg" data-c="pech-non"><img class="vp" src="m/pech-non.jpg" alt="Rotatsion pech: Bir yurishda bir arava non" loading="lazy"><video  loop muted playsinline preload="none" poster="m/pech-non.jpg"><source src="m/pech-non.mp4" type="video/mp4"></video></div><div data-k="fast" class="vx bz-bg" data-c="shaurma"><img class="vp" src="m/shaurma.jpg" alt="Shaurma apparati: Go'sht bir tekis qizarib, yupqa kesiladi" loading="lazy"><video  loop muted playsinline preload="none" poster="m/shaurma.jpg"><source src="m/shaurma.mp4" type="video/mp4"></video></div><div data-k="osh" class="vx bz-bg" data-c="plita"><img class="vp" src="m/plita.jpg" alt="Gaz plita: Kuchli olovda tez tayyorlash" loading="lazy"><video  loop muted playsinline preload="none" poster="m/plita.jpg"><source src="m/plita.mp4" type="video/mp4"></video></div><div class="bz-sh"></div><span class="live bz-lv">Ish jarayoni</span><div class="bz-in"><h1 class="bz-h1">Biznesingiz uchun professional <span>uskunalar</span></h1><p class="bz-q">Qanday biznesingiz bor? Tanlang — mos uskunalarni ko'rsatamiz.</p><div class="bz-tabs" role="group" aria-label="Biznes turi"><button type="button" class="bz-t on" data-k="qassob" aria-pressed="true">Qassobxona</button><button type="button" class="bz-t" data-k="lagmon" aria-pressed="false">Lag'mon va makaron</button><button type="button" class="bz-t" data-k="non" aria-pressed="false">Nonvoyxona</button><button type="button" class="bz-t" data-k="fast" aria-pressed="false">Fast-food</button><button type="button" class="bz-t" data-k="osh" aria-pressed="false">Oshxona va kafe</button></div><div class="bz-o"><b class="bz-h"></b><p class="bz-p"></p><div class="bz-c"></div><a class="btn btn-red bz-tg" href="https://t.me/simak_admin" target="_blank" rel="noopener">Mutaxassisdan maslahat olish</a></div></div></div></div><script type="application/json" id="bzdata">{"qassob": {"h": "Qassobxona uchun", "p": "Go'sht qiymalagich, suyak arra, slayser va teri shilish mashinasi.", "c": [["gosht-qiymalagichlar", "Go'sht qiymalagichlar"], ["suyak-arralar", "Suyak arralar"], ["boshqa-qassob-jihozlari", "Boshqa qassob jihozlari"], ["vakuum-va-qadoqlash-apparatlari", "Vakuum va qadoqlash"]]}, "lagmon": {"h": "Lag'mon va makaron sexi uchun", "p": "Xamir qorg'ich, xamir yoyish mashinasi va lag'mon apparatlari.", "c": [["makaron-va-lagmon-mashinalari", "Lag'mon apparatlari"], ["xamir-yoyish-mashinalari", "Xamir yoyish"], ["xamir-qorgichlar", "Xamir qorg'ichlar"]]}, "non": {"h": "Nonvoyxona va qandolat uchun", "p": "Pech, xamir qorg'ich, planetar mikser, xamir yoyish va bo'lish mashinalari.", "c": [["pechlar", "Pechlar"], ["xamir-qorgichlar", "Xamir qorg'ichlar"], ["planetar-mikserlar", "Planetar mikserlar"], ["xamir-yoyish-mashinalari", "Xamir yoyish"], ["konditer-vitrinalari", "Konditer vitrinalari"]]}, "fast": {"h": "Fast-food uchun", "p": "Frityur, lavash apparati, tovuq gril, toster, hot-dog va isituvchi vitrina.", "c": [["frityurlar", "Frityurlar"], ["lavash-apparatlari", "Lavash apparatlari"], ["tovuq-gril-apparatlari", "Tovuq gril"], ["gamburger-va-hot-dog-jihozlari", "Gamburger va hot-dog"], ["isituvchi-vitrinalar", "Isituvchi vitrinalar"]]}, "osh": {"h": "Oshxona va kafe uchun", "p": "Plita, guruch bug'lash, sabzavot kesgich, sovutish uskunalari va ichimlik apparatlari.", "c": [["plitalar", "Plitalar"], ["sabzavot-kesgich-va-tozalagichlar", "Sabzavot kesgich"], ["guruch-buglash-apparatlari", "Guruch bug'lash"], ["sovutish-uskunalari", "Sovutish"], ["sharbat-va-sok-jihozlari", "Sharbat va sok"]]}}</script>
 </div>
 
 <div class="wrap">
@@ -352,7 +440,7 @@ src="https://www.facebook.com/tr?id=3315628741961470&ev=PageView&noscript=1"
     <div class="fact"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6a9 9 0 00-8.500 12L6 33.500V42h8.500L30 26.500A9 9 0 0042 15l-6 6-6-3-3-6 6-6c-1-.1-2 0-3 0z"/></svg><div><b>Servis</b><span>Toshkentda servis ustasi</span></div></div>
   </div>
 </div>
-
+<section class="ishda"><div class="wrap"><h2>Uskunalar ishda</h2><p class="lead">Har bir uskuna qanday ishlashini ko'ring. Videoni bosing — shu turdagi modellar ochiladi.</p><div class="reels"><button type="button" class="reel" data-m="gosht-qiymalagichlar"><div class="vx" data-c="qiyma"><div class="vcap"><b>Go'sht qiymalagich</b><span>Qiyma ip-ip, bir tekis chiqadi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/qiyma.jpg" alt="Go'sht qiymalagich: Qiyma ip-ip, bir tekis chiqadi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/qiyma.jpg"><source src="m/qiyma.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="lavash-apparatlari"><div class="vx" data-c="shaurma"><div class="vcap"><b>Shaurma apparati</b><span>Go'sht bir tekis qizarib, yupqa kesiladi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/shaurma.jpg" alt="Shaurma apparati: Go'sht bir tekis qizarib, yupqa kesiladi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/shaurma.jpg"><source src="m/shaurma.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="boshqa-qassob-jihozlari"><div class="vx" data-c="slayser"><div class="vcap"><b>Slayser</b><span>Kolbasa va go'shtni yupqa, bir xil kesadi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/slayser.jpg" alt="Slayser: Kolbasa va go'shtni yupqa, bir xil kesadi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/slayser.jpg"><source src="m/slayser.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="pechlar"><div class="vx" data-c="pech"><div class="vcap"><b>SIMAK yarusli pech</b><span>Ko'rgazma zalimizdagi pech</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/pech.jpg" alt="SIMAK yarusli pech: Ko'rgazma zalimizdagi pech" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/pech.jpg"><source src="m/pech.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="suyak-arralar"><div class="vx" data-c="arra"><div class="vcap"><b>Suyak arra</b><span>Go'shtni suyagi bilan tekis kesadi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/arra.jpg" alt="Suyak arra: Go'shtni suyagi bilan tekis kesadi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/arra.jpg"><source src="m/arra.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="frityurlar"><div class="vx" data-c="frityur"><div class="vcap"><b>Frityur</b><span>Issiq yog'da bir tekis qizaradi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/frityur.jpg" alt="Frityur: Issiq yog'da bir tekis qizaradi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/frityur.jpg"><source src="m/frityur.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="makaron-va-lagmon-mashinalari"><div class="vx" data-c="lagmon"><div class="vcap"><b>Lag'mon apparati</b><span>Xamirni bir xil ingichka kesadi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/lagmon.jpg" alt="Lag'mon apparati: Xamirni bir xil ingichka kesadi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/lagmon.jpg"><source src="m/lagmon.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="pechlar"><div class="vx" data-c="pech-non"><div class="vcap"><b>Rotatsion pech</b><span>Bir yurishda bir arava non</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/pech-non.jpg" alt="Rotatsion pech: Bir yurishda bir arava non" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/pech-non.jpg"><source src="m/pech-non.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="plitalar"><div class="vx" data-c="plita"><div class="vcap"><b>Gaz plita</b><span>Kuchli olovda tez tayyorlash</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/plita.jpg" alt="Gaz plita: Kuchli olovda tez tayyorlash" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/plita.jpg"><source src="m/plita.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="xamir-yoyish-mashinalari"><div class="vx" data-c="yoyish2"><div class="vcap"><b>Xamir yoyish mashinasi</b><span>Katta xamir list bir tekis chiqadi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/yoyish2.jpg" alt="Xamir yoyish mashinasi: Katta xamir list bir tekis chiqadi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/yoyish2.jpg"><source src="m/yoyish2.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="vafli-va-krep-apparatlari"><div class="vx" data-c="vafli"><div class="vcap"><b>Belgiya vafli apparati</b><span>Xamirdan tayyor vafligacha</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/vafli.jpg" alt="Belgiya vafli apparati: Xamirdan tayyor vafligacha" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/vafli.jpg"><source src="m/vafli.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="planetar-mikserlar"><div class="vx" data-c="mikser"><div class="vcap"><b>Planetar mikser</b><span>Krem va xamirni bir xil aralashtiradi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/mikser.jpg" alt="Planetar mikser: Krem va xamirni bir xil aralashtiradi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/mikser.jpg"><source src="m/mikser.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="vakuum-va-qadoqlash-apparatlari"><div class="vx" data-c="vakuum"><div class="vcap"><b>Vakuum qadoqlagich</b><span>Go'shtni havosiz qadoqlaydi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/vakuum.jpg" alt="Vakuum qadoqlagich: Go'shtni havosiz qadoqlaydi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/vakuum.jpg"><source src="m/vakuum.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="sharbat-va-sok-jihozlari"><div class="vx" data-c="sharbat"><div class="vcap"><b>Sharbat press</b><span>Yangi siqilgan apelsin sharbati</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/sharbat.jpg" alt="Sharbat press: Yangi siqilgan apelsin sharbati" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/sharbat.jpg"><source src="m/sharbat.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="tosterlar-va-izgaralar"><div class="vx" data-c="kontakt"><div class="vcap"><b>Kontakt gril</b><span>Kotlet va sendvich bir vaqtda</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/kontakt.jpg" alt="Kontakt gril: Kotlet va sendvich bir vaqtda" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/kontakt.jpg"><source src="m/kontakt.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="shirinlik-va-popkorn-apparatlari"><div class="vx" data-c="popkorn"><div class="vcap"><b>Popkorn apparati</b><span>Issiq popkorn mijoz ko'z oldida</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/popkorn.jpg" alt="Popkorn apparati: Issiq popkorn mijoz ko'z oldida" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/popkorn.jpg"><source src="m/popkorn.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="xamir-qorgichlar"><div class="vx" data-c="qorish"><div class="vcap"><b>Xamir qorg'ich</b><span>Un va suyuqlik bir xil qoriladi</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/qorish.jpg" alt="Xamir qorg'ich: Un va suyuqlik bir xil qoriladi" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/qorish.jpg"><source src="m/qorish.mp4" type="video/mp4"></video></div></button><button type="button" class="reel" data-m="tosterlar-va-izgaralar"><div class="vx" data-c="toster"><div class="vcap"><b>Elektr toster</b><span>4 bo'lak non bir vaqtda</span><em>Modellarni ko'rish &rarr;</em></div><img class="vp" src="m/toster.jpg" alt="Elektr toster: 4 bo'lak non bir vaqtda" loading="lazy"><video data-auto loop muted playsinline preload="none" poster="m/toster.jpg"><source src="m/toster.mp4" type="video/mp4"></video></div></button></div></div></section>
 <section id="bolimlar">
   <div class="wrap">
     <h2>Uskuna bo'limlari</h2>
@@ -577,5 +665,78 @@ window.addEventListener('popstate',function(){close()});
 </script>
 <script>(function(){var h=document.querySelector('header'),on=false;function f(){var v=window.scrollY>40;if(v!==on){on=v;h.classList.toggle('sc',v)}}window.addEventListener('scroll',f,{passive:true});f()})();</script>
 <script src="js/narx.js?v=2"></script>
+<script>
+window.SIMAK_CLIPS=[{"id": "qiyma", "src": "m/qiyma.mp4", "poster": "m/qiyma.jpg", "t": "Go'sht qiymalagich", "s": "Qiyma ip-ip, bir tekis chiqadi", "m": "gosht-qiymalagichlar", "izoh": "sinovda", "reel": true}, {"id": "shaurma", "src": "m/shaurma.mp4", "poster": "m/shaurma.jpg", "t": "Shaurma apparati", "s": "Go'sht bir tekis qizarib, yupqa kesiladi", "m": "lavash-apparatlari", "izoh": "vizual namuna", "reel": true, "manba": "AI (Gemini)"}, {"id": "slayser", "src": "m/slayser.mp4", "poster": "m/slayser.jpg", "t": "Slayser", "s": "Kolbasa va go'shtni yupqa, bir xil kesadi", "m": "boshqa-qassob-jihozlari", "izoh": "vizual namuna", "reel": true, "manba": "AI (Gemini)"}, {"id": "pech", "src": "m/pech.mp4", "poster": "m/pech.jpg", "t": "SIMAK yarusli pech", "s": "Ko'rgazma zalimizdagi pech", "m": "pechlar", "izoh": "SIMAK ko'rgazma zalida", "reel": true}, {"id": "arra", "src": "m/arra.mp4", "poster": "m/arra.jpg", "t": "Suyak arra", "s": "Go'shtni suyagi bilan tekis kesadi", "m": "suyak-arralar", "izoh": "qassobxonada", "reel": true}, {"id": "frityur", "src": "m/frityur.mp4", "poster": "m/frityur.jpg", "t": "Frityur", "s": "Issiq yog'da bir tekis qizaradi", "m": "frityurlar", "izoh": "jarayon namunasi", "reel": true, "manba": "Pexels"}, {"id": "lagmon", "src": "m/lagmon.mp4", "poster": "m/lagmon.jpg", "t": "Lag'mon apparati", "s": "Xamirni bir xil ingichka kesadi", "m": "makaron-va-lagmon-mashinalari", "izoh": "lag'mon sexida", "reel": true}, {"id": "pech-non", "src": "m/pech-non.mp4", "poster": "m/pech-non.jpg", "t": "Rotatsion pech", "s": "Bir yurishda bir arava non", "m": "pechlar", "izoh": "nonvoyxonada", "reel": true}, {"id": "plita", "src": "m/plita.mp4", "poster": "m/plita.jpg", "t": "Gaz plita", "s": "Kuchli olovda tez tayyorlash", "m": "plitalar", "izoh": "vizual namuna", "reel": true, "manba": "AI (Gemini)"}, {"id": "yoyish2", "src": "m/yoyish2.mp4", "poster": "m/yoyish2.jpg", "t": "Xamir yoyish mashinasi", "s": "Katta xamir list bir tekis chiqadi", "m": "xamir-yoyish-mashinalari", "izoh": "sinovda", "reel": true}, {"id": "vafli", "src": "m/vafli.mp4", "poster": "m/vafli.jpg", "t": "Belgiya vafli apparati", "s": "Xamirdan tayyor vafligacha", "m": "vafli-va-krep-apparatlari", "izoh": "sinovda", "reel": true}, {"id": "mikser", "src": "m/mikser.mp4", "poster": "m/mikser.jpg", "t": "Planetar mikser", "s": "Krem va xamirni bir xil aralashtiradi", "m": "planetar-mikserlar", "izoh": "jarayon namunasi", "reel": true, "manba": "Pexels"}, {"id": "vakuum", "src": "m/vakuum.mp4", "poster": "m/vakuum.jpg", "t": "Vakuum qadoqlagich", "s": "Go'shtni havosiz qadoqlaydi", "m": "vakuum-va-qadoqlash-apparatlari", "izoh": "sinovda", "reel": true}, {"id": "sharbat", "src": "m/sharbat.mp4", "poster": "m/sharbat.jpg", "t": "Sharbat press", "s": "Yangi siqilgan apelsin sharbati", "m": "sharbat-va-sok-jihozlari", "izoh": "jarayon namunasi", "reel": true, "manba": "Pexels"}, {"id": "kontakt", "src": "m/kontakt.mp4", "poster": "m/kontakt.jpg", "t": "Kontakt gril", "s": "Kotlet va sendvich bir vaqtda", "m": "tosterlar-va-izgaralar", "izoh": "kafeda", "reel": true}, {"id": "popkorn", "src": "m/popkorn.mp4", "poster": "m/popkorn.jpg", "t": "Popkorn apparati", "s": "Issiq popkorn mijoz ko'z oldida", "m": "shirinlik-va-popkorn-apparatlari", "izoh": "jarayon namunasi", "reel": true, "manba": "Pexels"}, {"id": "qorish", "src": "m/qorish.mp4", "poster": "m/qorish.jpg", "t": "Xamir qorg'ich", "s": "Un va suyuqlik bir xil qoriladi", "m": "xamir-qorgichlar", "izoh": "sexda", "reel": true}, {"id": "toster", "src": "m/toster.mp4", "poster": "m/toster.jpg", "t": "Elektr toster", "s": "4 bo'lak non bir vaqtda", "m": "tosterlar-va-izgaralar", "izoh": "sinovda", "reel": true}, {"id": "sabzavot", "src": "m/sabzavot.mp4", "poster": "m/sabzavot.jpg", "t": "Sabzavot kesgich", "s": "Kartoshka va sabzi somoncha", "m": "sabzavot-kesgich-va-tozalagichlar", "izoh": "sinovda", "reel": false}, {"id": "gril", "src": "m/gril.mp4", "poster": "m/gril.jpg", "t": "Tovuq gril", "s": "Tovuqlar aylanib bir tekis qizaradi", "m": "tovuq-gril-apparatlari", "izoh": "oshxonada", "reel": false}, {"id": "ponchik", "src": "m/ponchik.mp4", "poster": "m/ponchik.jpg", "t": "Ponchik apparati", "s": "Ponchiklar bir tekis qizaradi", "m": "vafli-va-krep-apparatlari", "izoh": "sinovda", "reel": false}, {"id": "rotatsion", "src": "m/rotatsion.mp4", "poster": "m/rotatsion.jpg", "t": "Rotatsion pech", "s": "Ko'rgazma zalimizda", "m": "pechlar", "izoh": "ko'rgazma zalida", "reel": false}, {"id": "qiyma2", "src": "m/qiyma2.mp4", "poster": "m/qiyma2.jpg", "t": "Go'sht qiymalagich", "s": "Yaqindan ko'ring", "m": "gosht-qiymalagichlar", "izoh": "sinovda", "reel": false}, {"id": "lagmon-zal", "src": "m/lagmon-zal.mp4", "poster": "m/lagmon-zal.jpg", "t": "Lag'mon apparati", "s": "Ko'rgazma zalimizda sinov", "m": "makaron-va-lagmon-mashinalari", "izoh": "SIMAK ko'rgazma zalida", "reel": false}, {"id": "yoyish", "src": "m/yoyish.mp4", "poster": "m/yoyish.jpg", "t": "Xamir yoyish mashinasi", "s": "Xamirni bir xil qalinlikda yoyadi", "m": "xamir-yoyish-mashinalari", "izoh": "nonvoyxonada", "reel": false}, {"id": "lagmon2", "src": "m/lagmon2.mp4", "poster": "m/lagmon2.jpg", "t": "Lag'mon apparati", "s": "Bir yurishda tayyor lag'mon", "m": "makaron-va-lagmon-mashinalari", "izoh": "sinovda", "reel": false}, {"id": "vitrina", "src": "m/vitrina.mp4", "poster": "m/vitrina.jpg", "t": "Konditer vitrinasi", "s": "Shirinliklar chiroyli ko'rinadi", "m": "konditer-vitrinalari", "izoh": "jarayon namunasi", "reel": false, "manba": "Pexels"}];
+(function(){
+var C={};SIMAK_CLIPS.forEach(function(c){C[c.id]=c});window.__clip=function(id){return C[id]};
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var SD=navigator.connection&&navigator.connection.saveData;
+window.__noVideo=RM||SD;
+/* video[data-auto]: ko'rinsa o'ynaydi, ko'rinmasa to'xtaydi */
+function arm(v){if(v.__a)return;v.__a=1;v.muted=true;v.setAttribute('muted','');v.playsInline=true;
+ var box=v.closest('.vx');
+ v.addEventListener('playing',function(){if(box)box.classList.add('pl')});
+ if(window.__noVideo)return;
+ if(!('IntersectionObserver' in window)){v.play().catch(function(){});return}
+ var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){if(v.preload==='none')v.preload='auto';v.play().catch(function(){})}else{v.pause()}})},{threshold:.35});io.observe(v)}
+window.__arm=arm;
+function scan(){document.querySelectorAll('video[data-auto]').forEach(arm)}
+window.__scan=scan;
+document.addEventListener('DOMContentLoaded',scan);if(document.readyState!=='loading')scan();
+})();
+</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('bzdata').textContent),st=document.querySelector('.bz-st');if(!st)return;
+var o=st.querySelector('.bz-o'),H=st.querySelector('.bz-h'),P=st.querySelector('.bz-p'),Cc=st.querySelector('.bz-c'),tg=st.querySelector('.bz-tg');
+function sel(k,user){var d=D[k];if(!d)return;
+ st.querySelectorAll('.bz-t').forEach(function(b){var on=b.dataset.k===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ st.querySelectorAll('.bz-bg').forEach(function(b){var on=b.dataset.k===k;b.classList.toggle('on',on);var v=b.querySelector('video');if(v){if(on&&!window.__noVideo){v.preload='auto';v.play().catch(function(){})}else v.pause();v.addEventListener('playing',function(){b.classList.add('pl')},{once:true})}});
+ H.textContent=d.h;P.textContent=d.p;Cc.textContent='';d.c.forEach(function(c){var b=document.createElement('button');b.type='button';b.dataset.m=c[0];b.textContent=c[1];Cc.appendChild(b)});
+ tg.href='https://t.me/simak_admin?text='+encodeURIComponent("Assalomu alaykum, saytdan yozyapman. "+d.h.replace(' uchun','')+" uchun uskuna tanlashda maslahat kerak.");
+ o.style.animation='none';o.offsetWidth;o.style.animation='';
+ if(user)stop()}
+var keys=Object.keys(D),i=0,tm=setInterval(function(){if(document.hidden)return;i=(i+1)%keys.length;sel(keys[i])},7000);
+function stop(){clearInterval(tm)}
+st.querySelectorAll('.bz-t').forEach(function(b){b.addEventListener('click',function(){i=keys.indexOf(b.dataset.k);sel(b.dataset.k,true)})});
+sel(keys[0]);
+})();
+
+(function(){
+var ICO='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+/* bo'lim -> klip (faqat shu turdagi uskuna ishlayotgan haqiqiy video bo'lsa) */
+var BY={};SIMAK_CLIPS.forEach(function(c){(BY[c.m]=BY[c.m]||[]).push(c)});
+var vl=document.createElement('div');vl.className='vl';vl.innerHTML='<div class="vl-b"><button class="vl-x" aria-label="Yopish">&times;</button><span class="live vbadge">Ish jarayoni</span><video loop muted playsinline></video><div class="vcap"><b></b><span></span></div></div>';document.body.appendChild(vl);
+var V=vl.querySelector('video');
+function showV(c){V.poster=c.poster;V.src=c.src;vl.querySelector('.vcap b').textContent=c.t;vl.querySelector('.vcap span').textContent=c.s+' · '+(c.izoh||'');vl.classList.add('on');V.play().catch(function(){})}
+function hideV(){vl.classList.remove('on');V.pause()}
+vl.addEventListener('click',function(e){if(e.target===vl||e.target.closest('.vl-x'))hideV()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vl.classList.contains('on')){e.stopPropagation();hideV()}},true);
+/* model oynasi ochilganda kartalarga qo'shimchalar */
+var L=document.getElementById('ms-l'),T=document.getElementById('ms-t');
+new MutationObserver(function(){
+ var key=(location.hash||'').replace('#m-','');var cs=BY[key]||[];
+ L.querySelectorAll('.mi:not([data-x])').forEach(function(mi,idx){mi.dataset.x=1;
+  var w=mi.querySelector('.mi-img'),t=mi.querySelector('.mi-t'),btn=t.querySelector('.btn');
+  if(idx===0&&cs.length&&!L.querySelector('.ms-vid')){var bn=document.createElement('div');bn.className='ms-vid';
+   cs.forEach(function(c){var p=document.createElement('button');p.type='button';p.className='mi-play';p.innerHTML='<img src="'+c.poster+'" alt="">'+ICO+'<span><b>'+(cs.length>1?c.s:"Bu turdagi uskuna ishda")+'</b><small>Video · '+(c.izoh||'')+'</small></span>';p.addEventListener('click',function(){showV(c)});bn.appendChild(p)});
+   L.insertBefore(bn,mi)}
+  /* lupa: sichqoncha bilan yaqindan ko'rish (kompyuter) */
+  var lp=document.createElement('div');lp.className='loupe';w.appendChild(lp);
+  var hn=document.createElement('span');hn.className='mi-hint';hn.textContent='\u{1F50D} Yaqindan ko\'rish';w.appendChild(hn);
+  w.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var im=w.querySelectorAll('.mi-trk img')[[].indexOf.call(w.querySelectorAll('.mi-dots i'),w.querySelector('.mi-dots i.on'))]||w.querySelector('.mi-trk img');if(!im||!im.currentSrc)return;
+   var r=w.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;if(e.target.closest('.mi-ar')){w.classList.remove('lz');return}
+   w.classList.add('lz');lp.style.left=x+'px';lp.style.top=y+'px';lp.style.backgroundImage='url("'+im.currentSrc+'")';var z=2.4;lp.style.backgroundSize=(r.width*z)+'px '+(r.height*z)+'px';lp.style.backgroundPosition=(-x*z+85)+'px '+(-y*z+85)+'px';hn.style.opacity=0});
+  w.addEventListener('pointerleave',function(){w.classList.remove('lz')});
+ });
+}).observe(L,{childList:true});
+/* "Uskunalarimiz" kartalari: barmoq/sichqoncha bilan egib ko'rish + yorug'lik */
+document.querySelectorAll('.fc-img').forEach(function(b){b.classList.add('tilt');
+ function mv(e){var r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;b.style.setProperty('--ry',((x-.5)*16).toFixed(1)+'deg');b.style.setProperty('--rx',((.5-y)*12).toFixed(1)+'deg');b.style.setProperty('--gx',(x*100)+'%');b.style.setProperty('--gy',(y*100)+'%');b.style.setProperty('--go',1)}
+ b.addEventListener('pointermove',mv);b.addEventListener('pointerleave',function(){b.style.setProperty('--rx','0deg');b.style.setProperty('--ry','0deg');b.style.setProperty('--go',0)})});
+/* telefonda: kartalar ekranga kirganda yumshoq "nafas" (bir marta egilib qaytadi) */
+if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var b=x.target;b.style.setProperty('--ry','10deg');b.style.setProperty('--go',.8);setTimeout(function(){b.style.setProperty('--ry','0deg');b.style.setProperty('--go',0)},700);io.unobserve(b)}})},{threshold:.6});document.querySelectorAll('.fc-img').forEach(function(b){io.observe(b)})}
+})();
+</script>
 </body>
 </html>
